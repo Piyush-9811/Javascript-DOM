@@ -1,0 +1,13 @@
+Q4. Explain the purpose of the addEventListener method in JavaScript and how it facilitates event handling in the DOM.
+Solutions---
+
+
+element.addEventListener(type, handler, options) attaches an event handler without overwriting existing ones. It lets you:
+
+Attach multiple handlers for same event,
+
+Specify capture or once options,
+
+Easily remove the handler later with removeEventListener.
+
+Used with delegation and bubbling it gives flexible event control.

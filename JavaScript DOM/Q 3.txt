@@ -1,0 +1,5 @@
+3. What is event bubbling in the DOM
+Solutions---
+
+
+Event bubbling means when an event happens on a node (e.g., you click a button), it first fires on that node then automatically travels up the ancestor chain (parent → grandparent → …) triggering listeners along the way. This is why a click on a button can be caught by a listener on its parent element. We can stop it with event.stopPropagation() if needed.

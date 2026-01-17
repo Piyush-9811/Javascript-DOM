@@ -1,0 +1,14 @@
+2.  Explain the concept of event delegation and provide a scenario where it is beneficial.
+Solution---
+
+
+
+Event delegation means putting one event listener on a parent element instead of one per child. When an event fires on a child, it bubbles up and the parent listener handles it. It’s useful when:
+
+You have many similar children (lists, tables).
+
+Children are created or removed dynamically.
+
+You want less memory usage and easier code (one listener handles many items).
+
+Example scenario: a long todo list where items are added/removed — attach one click listener to the list container to handle all item clicks/delete clicks

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Q7 - Dropdown Menu</title>
+  <style>
+    nav { width:300px; margin:20px; }
+    ul { list-style: none; padding-left: 0; }
+    li { padding:6px 0; }
+    .submenu { display:none; margin-left: 20px; }
+    .show { display: block; }
+    a { text-decoration:none; color: #0a47a0; }
+  </style>
+</head>
+<body>
+  <h2>Q7: Dynamic Dropdown Menu</h2>
+
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li class="has-sub">
+        <a href="#">Services ▾</a>
+        <ul class="submenu">
+          <li><a href="#">Submenu 4</a></li>
+          <li><a href="#">Submenu 5</a></li>
+          <li><a href="#">Submenu 6</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <script>
+    // Use event listeners to toggle submenus when user hovers 
+    const items = document.querySelectorAll('.has-sub');
+
+    items.forEach(item => {
+      const submenu = item.querySelector('.submenu');
+
+      item.addEventListener('mouseenter', () => {
+        submenu.classList.add('show');
+      });
+
+      item.addEventListener('mouseleave', () => {
+        submenu.classList.remove('show');
+      });
+
+      
+      item.querySelector('a').addEventListener('click', (e) => {
+        e.preventDefault();
+        submenu.classList.toggle('show');
+      });
+    });
+  </script>
+</body>
+</html>

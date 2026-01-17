@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Q6 - Simple Carousel</title>
+  <style>
+    .carousel { width: 600px; margin: 20px auto; text-align:center; }
+    .carousel img { width:100%; height:350px; object-fit:cover; border:1px solid #ccc; }
+    .controls { margin-top:10px; }
+    button { padding:8px 12px; margin:0 8px; }
+  </style>
+</head>
+<body>
+  <h2>Q6: Simple Image Carousel</h2>
+  <div class="carousel">
+    <img id="slide" src="image1.jpg" alt="slide">
+    <div class="controls">
+      <button id="prev">Previous</button>
+      <button id="next">Next</button>
+    </div>
+  </div>
+
+  <script>
+    
+    const images = ['image1.jpg','image2.jpg','image3.jpg'];
+    let idx = 0;
+    const imgEl = document.getElementById('slide');
+
+    function show(i) {
+      idx = (i + images.length) % images.length;
+      imgEl.src = images[idx];
+    }
+    document.getElementById('prev').addEventListener('click', () => show(idx - 1));
+    document.getElementById('next').addEventListener('click', () => show(idx + 1));
+
+   
+
+  </script>
+</body>
+</html>

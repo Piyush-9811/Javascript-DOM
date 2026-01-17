@@ -1,0 +1,14 @@
+1. What is the DOM and its role in web development?
+Solution---
+
+
+The DOM (Document Object Model) is the browser’s live representation of the HTML page as a tree of objects (nodes). Every element — div, p, img, button — becomes a node you can read or change with JavaScript. 
+
+Example -
+Read page content and attributes,
+
+Change structure, styles and text dynamically,
+
+Respond to user actions (clicks, typing),
+
+Build interactive websites (single-page apps, dynamic forms, carousels).
